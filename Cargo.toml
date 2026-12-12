@@ -1,0 +1,17 @@
+[package]
+name = "llpp"
+description = "Lavori pubblici"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[package.metadata.msys]
+livello = "06"
+codice = "LLPP"
+
+[lints]
+workspace = true
+
+[dependencies]
+base_err = { path = "../02_BASE/base_err" }
