@@ -1,0 +1,5 @@
+@echo off
+REM GIT_MANU_5_REPORT_PUSH.BAT - RUST_06_LLPP (micro MANU) (06_LLPP\06_MANU): report dei push della repository del macro.
+REM Generato da BAT\GENERA_BAT_GIT.ps1: non modificare a mano. La logica e' in BAT\GIT_REPOSITORY.ps1 (97_REGOLE\PROCESSO.md, sezione Git).
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0..\..\BAT\GIT_REPOSITORY.ps1" -Azione ReportPush -Cartella "06_LLPP\06_MANU"
+if not defined NAVIGATORE_RUST pause
